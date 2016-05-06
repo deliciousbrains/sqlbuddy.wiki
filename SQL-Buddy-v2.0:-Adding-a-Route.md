@@ -12,7 +12,7 @@ If you need to do anything more complex you can access the underlying [RouteColl
 $router->routes()->add(...);
 ```
 
-More more info see the [Symfony routing docs](http://symfony.com/doc/current/components/routing/introduction.html).
+For more info see the [Symfony routing docs](http://symfony.com/doc/current/components/routing/introduction.html).
 
 ### Step 2
 
